@@ -6,7 +6,7 @@ except:
 	from shiboken2 import wrapInstance
 import maya.OpenMayaUI as omui
 
-IMAGE_DIR = 'C:/Users/ASUS/Documents/maya/2024/scripts/styletool'
+IMAGE_DIR = 'C:/Users/ASUS/Documents/maya/2024/scripts/styletool/Image'
 
 class StyleToolDialog(QtWidgets.QDialog):
 	def __init__(self, parent=None):
